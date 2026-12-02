@@ -1,4 +1,4 @@
-#### I'm Actium (actium_xyz)<br>
+#### I'm Actium (actiumxyz)<br>
 <BR>
 
 - 🔭 I’m currently working on my __Year 12 Design and Technology MDP__ labeled __Codename Mercury__
