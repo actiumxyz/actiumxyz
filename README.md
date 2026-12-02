@@ -1,10 +1,9 @@
-#### I am Actium (ugman21)<br>
+#### I'm Actium (actium_xyz)<br>
 <BR>
 
-- 🔭 I’m currently working on ___roblox game (school project)___
-- 🌱 I’m currently learning ___linux distributions___
-- 📫 How to reach me: [cgree231@gmail.com](mailto://cgree231@gmail.com)
-- ⚡ Fun fact: ___im shit at coding, dont trust me at all.___
+- 🔭 I’m currently working on my __Year 12 Design and Technology MDP__ labeled __Codename Mercury__
+- 🌱 I’m currently learning __Swift and SwiftUI__
+- 📫 How to reach me: [cgree@fsh.fyi](mailto://cgree@fsh.fyi)
 
 
 #### Past Projects (Deprecated)
